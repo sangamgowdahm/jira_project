@@ -1,0 +1,62 @@
+[
+  {
+    "input": "Resolve the following support ticket:\nTicket: Cannot access shared folder on \\\\server\\data\nDescription: Receiving 'Access Denied' even though I had access last week.",
+    "output": {
+      "solution": "Your AD permissions may have changed. Please request folder access through the IT portal, or check if your department group has been updated."
+    }
+  },
+  {
+    "input": "Resolve the following support ticket:\nTicket: Unable to connect to company VPN\nDescription: VPN connection times out on multiple networks.",
+    "output": {
+      "solution": "Reset VPN client configuration, clear cache, re-enter credentials, and ensure port 443 is open."
+    }
+  },
+  {
+    "input": "Resolve the following support ticket:\nTicket: Outlook emails not syncing\nDescription: Outlook inbox not updating. Can send but not receive emails.",
+    "output": {
+      "solution": "Verify IMAP/Exchange settings, clear Outlook cache via File → Account Settings → Repair Account, restart Outlook."
+    }
+  },
+  {
+    "input": "Resolve the following support ticket:\nTicket: Cannot log into HR portal\nDescription: Getting 'Invalid credentials' even after resetting password.",
+    "output": {
+      "solution": "Use company SSO login, clear cookies, or try incognito mode."
+    }
+  },
+  {
+    "input": "Resolve the following support ticket:\nTicket: Printer not working on 3rd floor\nDescription: HP LaserJet shows 'Offline' despite being powered on.",
+    "output": {
+      "solution": "Restart printer and computer, reinstall printer driver from company portal."
+    }
+  },
+  {
+    "input": "Resolve the following support ticket:\nTicket: Jenkins pipeline failed\nDescription: Build failed with error: 'npm install exited with code 1'.",
+    "output": {
+      "solution": "Update package-lock.json, run `npm cache clean --force`, retry build, verify package.json."
+    }
+  },
+  {
+    "input": "Resolve the following support ticket:\nTicket: Slow Wi-Fi in conference room\nDescription: Unable to join video calls, significant speed drop.",
+    "output": {
+      "solution": "Connect to 5GHz network (SSID: Company-5G), share MAC address with IT if issue persists."
+    }
+  },
+  {
+    "input": "Resolve the following support ticket:\nTicket: Software installation request denied\nDescription: User unable to install Visual Studio Code on workstation.",
+    "output": {
+      "solution": "Submit software request form for admin approval, or contact IT to deploy via software center."
+    }
+  },
+  {
+    "input": "Resolve the following support ticket:\nTicket: Laptop running slow\nDescription: System freezing frequently after recent updates.",
+    "output": {
+      "solution": "Clear temporary files, uninstall unused applications, and run system diagnostics."
+    }
+  },
+  {
+    "input": "Resolve the following support ticket:\nTicket: Two-factor authentication (2FA) not working\nDescription: Authenticator app not generating valid codes.",
+    "output": {
+      "solution": "Resync time on the authenticator app, or request a backup code via IT helpdesk."
+    }
+  }
+]

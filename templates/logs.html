@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Webhook Logs</title>
+    <meta http-equiv="refresh" content="5">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f4f6f8;
+            color: #333;
+        }
+        h1 {
+            color: #0073e6;
+            border-bottom: 2px solid #0073e6;
+            padding-bottom: 5px;
+        }
+        .log {
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .event {
+            font-weight: bold;
+            font-size: 1em;
+            color: #444;
+            margin-bottom: 8px;
+        }
+        .title {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #0073e6;
+            margin-bottom: 6px;
+        }
+        .desc {
+            margin: 10px 0;
+            padding: 10px;
+            background: #fafafa;
+            border-left: 3px solid #0073e6;
+            border-radius: 4px;
+        }
+        .llm {
+            margin-top: 10px;
+            padding: 12px;
+            background: #f9f9f9;
+            border-left: 4px solid #28a745;
+            border-radius: 4px;
+            white-space: pre-wrap;
+            font-family: Consolas, monospace;
+            font-size: 0.95em;
+            color: #222;
+        }
+    </style>
+</head>
+<body>
+    <h1>Recent Webhook Events</h1>
+
+    {% for log in logs %}
+        <div class="log">
+            <div class="event">📌 Event: {{ log.event_type }}</div>
+            <div class="title">Title: {{ log.title or "N/A" }}</div>
+            <div class="desc"><strong>Description:</strong> {{ log.description or "N/A" }}</div>
+            <div class="llm">{{ log.llm_analysis or "No LLM output" }}</div>
+        </div>
+    {% endfor %}
+</body>
+</html>
